@@ -51,7 +51,8 @@
     var help = group("help", [tab("faq", "/faq/", "FAQ", "faq"), tab("rules", "/rules/", "Rules", "rules"), tab("", "mailto:hello@sttar.com", "Contact us", "mail"), tab("", "https://sttar.com/download", "Get the app", "phone", true)]);
     // admin stays quiet: only a browser already logged in with the team key sees one dim "Team" link at the bottom
     var you, card = "", team = G && G.load("grow_team");
-    var teamLink = team ? '<a class="side-team" href="/team/" data-tip="Team"' + (page === "team" ? ' aria-current="page"' : "") + ">" + icon("lock") + "<span>Team</span></a>" : "";
+    // the team way in: always pinned at the very bottom, dim and small so ambassadors don't notice it
+    var teamLink = '<a class="side-team" href="/team/" data-tip="Team"' + (page === "team" ? ' aria-current="page"' : "") + ">" + icon("lock") + "<span>team</span></a>";
     if (who) {
       you = group("you", [tab("me", "/me/#stats", "My stats", "stats"), tab("me-share", "/me/#share-kit", "Share kit", "send"), tab("me-pay", "/me/#payout", "Payout", "wallet")]);
       var link = who.link ? who.link.replace(/^https?:\/\//, "") : "";
@@ -70,7 +71,7 @@
     side.innerHTML =
       '<div class="side-top"><a class="side-brand" href="/" aria-label="Sttar ambassadors home">' + MARK + '<span class="side-word">Sttar</span><span class="side-tag">ambassadors</span></a>' +
         '<button class="side-toggle" type="button" aria-controls="side">' + icon("lines") + "</button></div>" +
-      '<nav class="side-nav" aria-label="Main">' + (who ? you + program + help : program + you + help) + teamLink + "</nav>" + card;
+      '<nav class="side-nav" aria-label="Main">' + (who ? you + program + help : program + you + help) + "</nav>" + '<div class="side-end">' + card + teamLink + "</div>";
     label();
 
     var act = "";
