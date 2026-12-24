@@ -66,11 +66,6 @@
           <div class="panel"><h2>Your friends</h2><div id="friends"></div></div>
         </div>
         <div>
-          <div class="panel" id="lbcard" hidden>
-            <h2 id="lbtitle">Top this month</h2>
-            <table class="board"><thead><tr><th scope="col">Rank</th><th scope="col" id="lbcol">Ambassador</th><th scope="col">Qualified</th><th scope="col">Joined</th></tr></thead><tbody id="lb"></tbody></table>
-            <p class="small muted mt-lg" id="lbme" hidden></p>
-          </div>
           <div class="panel">
             <h2>How a friend counts</h2>
             <ol class="rule">
@@ -209,7 +204,7 @@
 
     if (group) {
       $("linktitle").textContent = "Your group's link"; $("rule-follow").textContent = "Follows @" + d.username + " first";
-      $("share").textContent = "Share our link"; $("lbcol").textContent = "Group";
+      $("share").textContent = "Share our link";
     }
     $("link").textContent = shown;
     $("copy").onclick = function () { G.copy(d.link, $("copy"), "Copy"); };
@@ -317,11 +312,6 @@
       box.appendChild(row);
     });
 
-    if (d.leaderboard && d.leaderboard.top.length) {
-      $("lbcard").hidden = false; $("lbtitle").textContent = group ? "Top groups this month" : "Top this month";
-      d.leaderboard.top.forEach(function (b) { $("lb").appendChild(G.lbRow(b.rank, group ? b.name : "@" + b.username, b.qualified, b.joined, b.you)); });
-      if (d.leaderboard.rank > 5) { $("lbme").hidden = false; $("lbme").textContent = "You are number " + d.leaderboard.rank + " of " + d.leaderboard.of + " this month."; }
-    }
     $("updated").textContent = G.ago(d.updated);
   }).catch(function () { show("bad"); $("badmsg").textContent = "Could not load your stats. Check your signal and reload."; });
 })();
