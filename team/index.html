@@ -16,18 +16,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#F7F1EA">
+<meta name="theme-color" content="#121212">
 <link rel="icon" href="https://sttar.com/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://sttar.com/assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="preload" href="../assets/light/blue.webp" as="image">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
-<body data-page="team" data-footer="mini">
-<main class="sec-s">
+<body class="dark" data-page="team" data-footer="mini">
+<main class="desk">
+<div class="light" aria-hidden="true"><img class="blue" src="../assets/light/blue.webp" alt="" width="1600" height="1000"></div>
 <div class="container">
   <section id="gate" hidden>
-    <div class="grid12 form-grid">
+    <div class="gate">
       <div class="form-intro"><h1>team login.</h1><p class="lead">For the Sttar team. Log in once and this browser keeps you in.</p><p class="small muted mt-xl">The key is <b>admin_key</b> in the Config tab of the grow Sheet. Let your browser or password manager save it and it fills in next time.</p></div>
       <form class="form-card" id="keyform" method="post" action="/team/" novalidate>
         <input type="text" name="username" value="Sttar team" autocomplete="username" hidden>
@@ -67,7 +69,7 @@
 </div>
 </main>
 <script src="../assets/grow.js"></script>
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=3"></script>
 <script>
 (function () {
   var G = window.GROW, $ = function (id) { return document.getElementById(id); };

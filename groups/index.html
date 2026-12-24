@@ -14,17 +14,19 @@
 <meta property="og:description" content="One tracked Sttar link for your sorority, frat or club. Every friend who joins and posts raises money for your cause.">
 <meta property="og:image" content="https://sttar.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F1EA">
+<meta name="theme-color" content="#121212">
 <link rel="icon" href="https://sttar.com/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://sttar.com/assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="preload" href="../assets/light/gold.webp" as="image">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
 <body data-page="groups">
 <main>
-<section class="hero">
-  <div class="container grid12">
+<section class="hero-g lit dark">
+  <div class="light" aria-hidden="true"><img  src="../assets/light/gold.webp" alt="" width="1600" height="1000"></div>
+  <div class="container">
     <div class="hero-text">
       <h1>raise money for your chapter.</h1>
       <p class="lead">One Sttar link for the whole group. Every friend who posts raises <span data-grate>$2</span>.</p>
@@ -41,13 +43,13 @@
   </div>
 </section>
 
-<section class="sec rule-top" id="how">
-  <div class="container grid12 rows">
-    <div class="rows-head">
+<section class="sec" id="how">
+  <div class="container split-2">
+    <div class="stick">
       <h2>how a group link works</h2>
       <p class="lead">For sororities, frats, clubs and teams.</p>
     </div>
-    <ol class="rule rows-body">
+    <ol class="rule">
       <li class="reveal" style="--n:0"><div><h3>Sign up once</h3><p>Your group’s name, the cause the money goes to, and a Sttar account for the link to open.</p></div></li>
       <li class="reveal" style="--n:1"><div><h3>Everyone shares it</h3><p>Post it in the GroupMe and on stories. New friends follow your group’s account.</p></div></li>
       <li class="reveal" style="--n:2"><div><h3>The money adds up</h3><p>Each new friend who posts <span data-shots>3</span> Daily Shots in a <span data-days>week</span> adds <span data-grate>$2</span>, paid monthly to your cause.</p></div></li>
@@ -55,8 +57,8 @@
   </div>
 </section>
 
-<section class="sec on-ink">
-  <div class="container grid12 split">
+<section class="sec dark">
+  <div class="container duo">
     <div class="split-text">
       <h2>what you need to start</h2>
       <dl class="facts">
@@ -65,7 +67,7 @@
         <div><dt>A Sttar account</dt><dd>Your chapter’s account works best. It cannot also be someone’s personal ambassador account.</dd></div>
         <div data-if-gcap><dt>A ceiling</dt><dd>Up to <span data-gcap>$200</span> a month per group.</dd></div>
       </dl>
-      <div class="actions mt-xl"><a class="btn" href="/signup/?group">Sign up your group</a></div>
+      <div class="actions"><a class="btn" href="/signup/?group">Sign up your group</a></div>
     </div>
     <div class="split-art">
       <figure class="photo reveal"><img src="../assets/img/s17.jpg" width="239" height="298" alt="Friends at an outdoor event at sunset" loading="lazy"><figcaption>sunset</figcaption></figure>
@@ -74,9 +76,9 @@
 </section>
 
 <section class="sec">
-  <div class="container grid12 rows">
-    <div class="rows-head"><h2>group questions</h2><p class="lead"><a href="/faq/">All questions</a></p></div>
-    <div class="rows-body faq">
+  <div class="container split-2">
+    <div class="stick"><h2>group questions</h2><p class="lead"><a href="/faq/">All questions</a></p></div>
+    <div class="faq">
       <details><summary>Why does the link need a Sttar account?</summary><p>That is how we track it. The link opens that profile, and a new friend counts for your group when they follow it first.</p></details>
       <details><summary>Can members have their own link too?</summary><p>Yes, with their personal accounts. Each Sttar account is either a person or a group, never both.</p></details>
       <details><summary>Who can see our stats?</summary><p>Anyone you send your group’s stats link to. Share it with your exec board or the whole chapter.</p></details>
@@ -85,7 +87,7 @@
 </section>
 </main>
 <script src="../assets/grow.js"></script>
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=3"></script>
 <script>
 (function () { var G = window.GROW; G.get({ a: "public" }).then(function (d) { if (d && d.ok) G.fill(d.program); }).catch(function () {}); })();
 </script>

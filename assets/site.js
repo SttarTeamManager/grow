@@ -123,8 +123,6 @@
   });
   var onChange = function () { if (!small.matches) setOpen(false); rail(); };
   [small, mid].forEach(function (m) { if (m.addEventListener) m.addEventListener("change", onChange); else m.addListener(onChange); });
-  var onScroll = function () { bar.classList.toggle("scrolled", window.scrollY > 8); };
-  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
   var footLinks = '<div class="footer-links"><a class="foot-quiet" href="/team/">Sttar Inc.</a><a href="/">Ambassadors</a><a href="/groups/">Groups</a><a href="/leaderboard/">Leaderboard</a><a href="/faq/">FAQ</a><a href="/rules/">Rules</a><a href="https://sttar.com">sttar.com</a><a href="mailto:hello@sttar.com">hello@sttar.com</a></div>';
   var foot = document.createElement("footer");
@@ -132,8 +130,9 @@
     foot.className = "foot-mini";
     foot.innerHTML = '<div class="container">' + footLinks + "</div>";
   } else {
-    foot.className = "footer on-ink";
+    foot.className = "footer dark";
     foot.innerHTML =
+      '<div class="light" aria-hidden="true"><img src="/assets/light/pink.webp" alt="" loading="lazy" width="1600" height="1000"></div>' +
       '<div class="container">' +
         '<p class="statement">your friends are already taking the photos.</p>' +
         (who ? '<div class="actions"><a class="btn" href="/me/">Open my stats</a></div>'
@@ -183,12 +182,6 @@
     if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; tick(); }).observe(deck);
     tick();
   });
-
-  var wall = document.getElementById("wall");
-  if (wall) {
-    wall.addEventListener("mouseenter", function () { wall.classList.add("hovering"); });
-    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { wall.classList.toggle("offscreen", !e[0].isIntersecting); }).observe(wall);
-  }
 
   var rev = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !still) {

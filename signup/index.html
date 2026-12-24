@@ -14,32 +14,35 @@
 <meta property="og:description" content="Get your own Sttar invite link, or one for your whole group, in a minute.">
 <meta property="og:image" content="https://sttar.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F1EA">
+<meta name="theme-color" content="#121212">
 <link rel="icon" href="https://sttar.com/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://sttar.com/assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="preload" href="../assets/light/pink.webp" as="image">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
-<body data-page="signup" data-footer="mini">
+<body class="dark" data-page="signup" data-footer="mini">
 <main class="join-page">
+  <div class="light" aria-hidden="true"><img class="pink" src="../assets/light/pink.webp" alt="" width="1600" height="1000"><img class="gold" src="../assets/light/gold.webp" alt="" width="1600" height="1000"></div>
   <div class="container join-grid">
     <div class="join-intro">
       <div class="join-fan" aria-hidden="true">
         <figure style="--r:-9deg;--x:0px;--k:0"><img src="../assets/img/s4.jpg" alt="" width="560" height="700"></figure>
-        <figure style="--r:4deg;--x:58px;--k:1"><img src="../assets/img/s7.jpg" alt="" width="560" height="700"></figure>
-        <figure style="--r:-3deg;--x:116px;--k:2"><img src="../assets/img/s12.jpg" alt="" width="560" height="700"><span>+<span data-rate>$2</span></span></figure>
+        <figure style="--r:4deg;--x:92px;--k:1"><img src="../assets/img/s7.jpg" alt="" width="560" height="700"></figure>
+        <figure style="--r:-3deg;--x:184px;--k:2"><img src="../assets/img/s12.jpg" alt="" width="560" height="700"><span>+<span data-rate>$2</span></span></figure>
       </div>
       <h1 id="title">become a Sttar ambassador.</h1>
       <p class="lead" id="lead">Get your link in a minute. Earn <span data-rate>$2</span> for every friend who joins and posts.</p>
     </div>
 
     <form class="join-card" id="form" novalidate>
-      <div class="tabs" role="tablist" aria-label="Who is joining">
+      <div class="tabs seg" role="tablist" aria-label="Who is joining">
         <button type="button" role="tab" id="tab-person" aria-selected="true">Just me</button>
         <button type="button" role="tab" id="tab-group" aria-selected="false">My group</button>
       </div>
 
+      <div class="box">
       <div id="group-fields" hidden>
         <div class="field"><label for="gname">Group name</label><input id="gname" name="group_name" type="text" maxlength="50" placeholder="Kappa Delta UIUC" autocomplete="organization"></div>
         <div class="field"><label for="cause">Where the money goes</label><input id="cause" name="cause" type="text" maxlength="80" placeholder="Our philanthropy"></div>
@@ -61,6 +64,7 @@
       <p class="msg" id="msg" role="status"></p>
       <p class="small muted" id="fine">Joining means you agree to the <a href="/rules/">program rules</a>. Your username can appear on the leaderboard.</p>
       <p class="small muted join-already" id="already">Already joined? <a href="/me/">Log in</a>. New to Sttar? <a href="https://sttar.com">Get the app</a> first.</p>
+      </div>
     </form>
 
     <ul class="perks" id="perks">
@@ -71,7 +75,7 @@
   </div>
 </main>
 <script src="../assets/grow.js"></script>
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=3"></script>
 <script>
 (function () {
   var G = window.GROW, $ = function (id) { return document.getElementById(id); };

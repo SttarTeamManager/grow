@@ -16,17 +16,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#F7F1EA">
+<meta name="theme-color" content="#121212">
 <link rel="icon" href="https://sttar.com/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://sttar.com/assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="preload" href="../assets/light/blue.webp" as="image">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
-<body data-page="me" data-footer="mini">
-<main>
-<section class="sec-s" id="signin" hidden>
-  <div class="container grid12 form-grid">
+<body class="dark" data-page="me" data-footer="mini">
+<main class="desk">
+<div class="light" aria-hidden="true"><img class="blue" src="../assets/light/blue.webp" alt="" width="1600" height="1000"></div>
+<section id="signin" hidden>
+  <div class="container gate">
     <div class="form-intro">
       <h1>log in to see your stats.</h1>
       <p class="lead">Log in with the Sttar account you joined with. Groups use the account their link opens.</p>
@@ -41,7 +43,7 @@
   </div>
 </section>
 
-<section class="sec-s" id="dash" data-view="stats" hidden>
+<section id="dash" data-view="stats" hidden>
   <div class="container">
     <div class="dash-head">
       <div>
@@ -119,7 +121,7 @@
             </div>
             <div class="field mt-xl">
               <p class="label" id="paylabel">How we pay you</p>
-              <div class="tabs paytabs" role="radiogroup" aria-labelledby="paylabel">
+              <div class="tabs seg paytabs" role="radiogroup" aria-labelledby="paylabel">
                 <button type="button" role="radio" id="pm-venmo" aria-checked="true" aria-selected="true">Venmo</button>
                 <button type="button" role="radio" id="pm-zelle" aria-checked="false" aria-selected="false">Zelle</button>
               </div>
@@ -139,7 +141,7 @@
   </div>
 </section>
 
-<section class="sec" id="bad" hidden>
+<section id="bad" hidden>
   <div class="container">
     <h1>link not found.</h1>
     <p class="lead mt-lg" id="badmsg">This stats link is not valid.</p>
@@ -150,7 +152,7 @@
 
 <script src="../assets/qr.js"></script>
 <script src="../assets/grow.js"></script>
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=3"></script>
 <script>
 (function () {
   var G = window.GROW, $ = function (id) { return document.getElementById(id); };
