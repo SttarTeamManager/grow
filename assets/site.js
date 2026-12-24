@@ -134,7 +134,7 @@
     foot.innerHTML =
       '<div class="light" aria-hidden="true"><img src="/assets/light/pink.webp" alt="" loading="lazy" width="1600" height="1000"></div>' +
       '<div class="container">' +
-        '<p class="statement">your friends are already taking the photos.</p>' +
+        '<p class="statement">' + (who ? "share your link." : "get your link.") + "</p>" +
         (who ? '<div class="actions"><a class="btn" href="/me/">Open my stats</a></div>'
              : '<div class="actions"><a class="btn" href="/signup/">Become an ambassador</a><a class="btn-quiet" href="/signup/?group">Sign up a group</a></div>') +
         footLinks +
